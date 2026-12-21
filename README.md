@@ -15,6 +15,7 @@ They are plain Markdown with YAML frontmatter (`name`, `description`), so they w
 | [paired-device-troubleshooting](skills/paired-device-troubleshooting/SKILL.md) | Fixing a nearby fault instead of the user's actual symptom, and delivering software to their machine that fails on a missing runtime or wrong line endings. |
 | [simulation-invariant-audit](skills/simulation-invariant-audit/SKILL.md) | Rule-bound simulations where the form enforces a rule but free text, meetings or another entry point walks around it. |
 | [segmented-video-continuity](skills/segmented-video-continuity/SKILL.md) | Multi-segment AI video where faces, clothing, layout or lighting drift between segments and nobody frame-checked before splicing. |
+| [multi-recipient-send-ledger](skills/multi-recipient-send-ledger/SKILL.md) | Personalized message bundles to many named recipients where someone is silently omitted, half-served or sent twice, and a total count hides all three. |
 
 ## Quick start
 

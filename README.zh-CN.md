@@ -15,6 +15,7 @@
 | [paired-device-troubleshooting](skills/paired-device-troubleshooting/SKILL.md) | 修了个相邻故障而不是用户真正的症状；交付到用户电脑的软件因缺运行时或换行符错误跑不起来。 |
 | [simulation-invariant-audit](skills/simulation-invariant-audit/SKILL.md) | 规则型模拟里表单守规矩、自由文本/会议等其他入口却绕过规则。 |
 | [segmented-video-continuity](skills/segmented-video-continuity/SKILL.md) | 多段 AI 视频人物脸、服装、布局、光线跨段漂移，拼接前没人逐段帧检。 |
+| [multi-recipient-send-ledger](skills/multi-recipient-send-ledger/SKILL.md) | 给多位具名收件人发个性化消息包时，有人被静默漏发、只收到一半或被重复发送，而总数把三种情况都藏住了。 |
 
 ## 快速开始
 
